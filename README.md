@@ -48,7 +48,7 @@ Want 3 less bland ideas, based on 'The Decline of Deviance'? [y/n] > y
 4. **3 less bland ideas.** For each move, only *that move's own article paragraphs* are sent to the model, which
    writes 4 taglines (32 candidates in total). The meter scores all of them. The least bland candidate per move
    is kept, anything below 5 is dropped as off-brief, and the 3 least bland ideas from **3 different article
-   sections** are saved.
+   sections** are saved. If your own tagline scores below 5, it is already far outsire the AI default and the app stops after saving the score.
 
 ## Why not just prompt ChatGPT?
 

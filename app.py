@@ -145,6 +145,10 @@ def main() -> int:
         })
         print("  Result saved to output/results.jsonl")
 
+        if score["blandness"] < MIN_BLANDNESS:
+            print("\nYour tagline is already very far from the AI default. No additional ideas needed.")
+            return 0
+
         if not args.yes:
             try:
                 ans = input("\nWant 3 less bland ideas, based on 'The Decline of Deviance'? [y/n] > ")
