@@ -1,0 +1,100 @@
+{
+  "source": "https://www.experimental-history.com/p/the-decline-of-deviance",
+  "moves": [
+    {
+      "id": "leave-the-18-mile-orbit",
+      "section": "3. PEOPLE ARE STAYING PUT",
+      "became_uniform": "Americans, especially young people, became less likely to move and more likely to remain close to home.",
+      "strategy": "Make the tagline invite people to ditch the familiar and become a stranger on purpose.",
+      "quote": "the typical adult lives only 18 miles from his or her mother",
+      "paragraphs": [
+        "P21",
+        "P22",
+        "P23"
+      ]
+    },
+    {
+      "id": "break-the-sequel-loop",
+      "section": "4. CULTURE IS STAGNATING",
+      "became_uniform": "Popular culture became dominated by fewer artists, franchises, sequels, spinoffs, and repetitive forms.",
+      "strategy": "Position the brand as the original that refuses to live off old stuff.",
+      "quote": "all popular forms of art had become “oligopolies”",
+      "paragraphs": [
+        "P26",
+        "P27",
+        "P28"
+      ]
+    },
+    {
+      "id": "escape-the-content-factory",
+      "section": "5. THE INTERNET AIN’T INTERESTING ANYMORE",
+      "became_uniform": "Websites, profiles, influencer voices, and video thumbnails converged into the same sleek and identical patterns.",
+      "strategy": "Reject the content factory and make the brand look and sound unmistakably its own.",
+      "quote": "Every site has converged on the same look",
+      "paragraphs": [
+        "P35",
+        "P36",
+        "P39"
+      ]
+    },
+    {
+      "id": "choose-interesting-texture",
+      "section": "6. THERE’S LESS TEXTURE IN ARCHITECTURE",
+      "became_uniform": "Cafes, apartments, AirBnBs, and offices began looking increasingly same-y despite the ability to make interesting buildings.",
+      "strategy": "Add visible texture, flourish, and interest where everyone else chooses sameness.",
+      "quote": "We’re still capable of making interesting buildings—we just choose not to.",
+      "paragraphs": [
+        "P42",
+        "P44",
+        "P45"
+      ]
+    },
+    {
+      "id": "unbland-the-brand",
+      "section": "7. BRANDS? MORE LIKE...BLANDS. HEH YEAH, GOT ‘EM",
+      "became_uniform": "Brands converged on similar sans serif logos, similar social voices, and black, gray, white, or silver palettes.",
+      "strategy": "Give the brand an image, voice, and color that cannot be mistaken for the rest.",
+      "quote": "Brands seem to be converging on the same kind of logo",
+      "paragraphs": [
+        "P47",
+        "P48",
+        "P49"
+      ]
+    },
+    {
+      "id": "risk-the-reputation",
+      "section": "WE CARE MORE ABOUT BEING ALIVE",
+      "became_uniform": "Safer lives made people protect their future and reputation, nudging decisions toward the safer option.",
+      "strategy": "Make the line reward a little reputational bravery instead of another safe choice.",
+      "quote": "Everything’s gotta last: your joints, your skin, and most importantly, your reputation.",
+      "paragraphs": [
+        "P83",
+        "P89",
+        "P90"
+      ]
+    },
+    {
+      "id": "launch-without-permission",
+      "section": "THE STATUE OF LIMITATIONS",
+      "became_uniform": "Art became the kind of thing that now seems inadvisable without permission, payment, affordability, or institutional approval.",
+      "strategy": "Act as if the work belongs there already, and make the tagline feel deposited without permission.",
+      "quote": "deposited there without permission or payment",
+      "paragraphs": [
+        "P92",
+        "P95",
+        "P96"
+      ]
+    },
+    {
+      "id": "make-weirdness-a-choice",
+      "section": "THE STATUE OF LIMITATIONS",
+      "became_uniform": "As everyday danger disappeared, good weirdness needed deliberate spaces and tolerance to survive.",
+      "strategy": "Choose weirdness openly and create a tucked-away space where strange things can grow.",
+      "quote": "For the first time in history, weirdness is a choice.",
+      "paragraphs": [
+        "P97",
+        "P98"
+      ]
+    }
+  ]
+}
